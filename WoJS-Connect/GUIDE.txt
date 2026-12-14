@@ -1,0 +1,7 @@
+On Windows install Python 3.12 or newer. Extract this folder and run Connect.cmd.
+Close any local SoDOff servers first. Use the HTTPS deployment URL (no /health).
+Get private-key.txt from your deployment Files. Keep it private. Do not paste it into chat.
+The game uses localhost HTTP and the helper connects over HTTPS. The MMO socket
+connects directly to the host. Only use test accounts and unique test passwords.
+Remote game content still requires jsrest.com. Client compatibility is unverified.
+The client is third-party software. Only launch it if you trust the source.
